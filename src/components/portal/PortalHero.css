@@ -1,0 +1,69 @@
+/* src/components/portal/PortalHero.css */
+.portal-hero {
+  padding: 8rem 1rem 6rem;
+  background: var(--gradient-hero);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.portal-hero-content {
+  max-width: 800px;
+  width: 100%;
+}
+
+.search-container {
+  background: white;
+  border-radius: 9999px;
+  padding: 0.5rem 1rem 0.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-xl);
+  border: 2px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.search-container:focus-within {
+  border-color: var(--primary-500);
+  box-shadow: var(--shadow-glow);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1.125rem;
+  color: var(--foreground);
+}
+
+.search-icon {
+  color: var(--foreground-muted);
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.photo-btn {
+  background: var(--foreground);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.photo-btn:hover {
+  transform: scale(1.05);
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
