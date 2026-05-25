@@ -1,7 +1,14 @@
 // src/components/portal/QuestionCard.tsx
 import { User, CheckCircle2 } from "lucide-react";
 
-export function QuestionCard({ question, author, category, verified = false }: any) {
+interface QuestionCardProps {
+  question: string;
+  author: string;
+  category: string;
+  verified?: boolean;
+}
+
+export function QuestionCard({ question, author, category, verified = false }: QuestionCardProps) {
   return (
     <div className="bg-white border border-border rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
       <div className="flex justify-between items-start mb-4">

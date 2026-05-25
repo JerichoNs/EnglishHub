@@ -1,7 +1,15 @@
 // src/components/experts/ExpertCard.tsx
-import { Star, Award, MessageSquare, ShieldCheck } from "lucide-react";
+import { Star, MessageSquare, ShieldCheck } from "lucide-react";
 
-export function ExpertCard({ name, specialty, rating, badges, online = false }: any) {
+interface ExpertCardProps {
+  name: string;
+  specialty: string;
+  rating: number;
+  badges: string[];
+  online?: boolean;
+}
+
+export function ExpertCard({ name, specialty, rating, badges, online = false }: ExpertCardProps) {
   return (
     <div className="bg-white border border-border rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all border-b-4 border-b-primary-500 relative group">
       {online && (
